@@ -1,13 +1,7 @@
 {
-  "version": "2026-12-19T17:52:43.6831517Z",
+  "version": "2026-12-19T18:50:32.9949814Z",
   "rootPath": "_self",
   "files": [
-    {
-      "relativePath": "publish/CatalogTransfer.Core.pdb",
-      "size": 19572,
-      "hash": "sha256-601be1f804118d50228dd7bf6add2e973e5a28c548ed40b35c10df41d0aa7fd0",
-      "zipEntryName": "publish/CatalogTransfer.Core.pdb"
-    },
     {
       "relativePath": "publish/D3DCompiler_47_cor3.dll",
       "size": 4916840,
@@ -22,15 +16,27 @@
     },
     {
       "relativePath": "publish/MDL.exe",
-      "size": 146946867,
-      "hash": "sha256-6c462456535d258517e6ef01dbfa44b0c28257b2a8dc3c43be28e90f39591c99",
+      "size": 148398484,
+      "hash": "sha256-5f7c7353aa8f50f2eec898336aa62b77c3dec6769f777735d0c2a05ed47e4430",
       "zipEntryName": "publish/MDL.exe"
     },
     {
-      "relativePath": "publish/MDL.pdb",
-      "size": 39748,
-      "hash": "sha256-10b0f5d8391de4582234041a4cc0257d5f543f050ca985ae1a4467ddf7be761e",
-      "zipEntryName": "publish/MDL.pdb"
+      "relativePath": "publish/Microsoft.Web.WebView2.Core.xml",
+      "size": 680061,
+      "hash": "sha256-6c11eef3b7e4f4105f35070ea3d1979eefa1929949f2ca24e4813982799055fb",
+      "zipEntryName": "publish/Microsoft.Web.WebView2.Core.xml"
+    },
+    {
+      "relativePath": "publish/Microsoft.Web.WebView2.WinForms.xml",
+      "size": 41869,
+      "hash": "sha256-6a8ec199373824fdebceda7b3d780d0b31c82edceae04d92391027c971dea6c2",
+      "zipEntryName": "publish/Microsoft.Web.WebView2.WinForms.xml"
+    },
+    {
+      "relativePath": "publish/Microsoft.Web.WebView2.Wpf.xml",
+      "size": 143649,
+      "hash": "sha256-0eff898556c2010ad07f29d9ada70fb1e14255c6ae574df8be4396de0f397c3a",
+      "zipEntryName": "publish/Microsoft.Web.WebView2.Wpf.xml"
     },
     {
       "relativePath": "publish/PenImc_cor3.dll",
@@ -51,6 +57,12 @@
       "zipEntryName": "publish/vcruntime140_cor3.dll"
     },
     {
+      "relativePath": "publish/WebView2Loader.dll",
+      "size": 195424,
+      "hash": "sha256-aab9cedc175f7c4173a864e4d8b5708ccde7a2bd5fd07ea7365e85944e6aaff3",
+      "zipEntryName": "publish/WebView2Loader.dll"
+    },
+    {
       "relativePath": "publish/wpfgfx_cor3.dll",
       "size": 1963816,
       "hash": "sha256-5245476eed26c58e120dbad3cb138f8d7fac755836b611def109fee0d78aecb9",
@@ -64,7 +76,7 @@
       "size": 16777216,
       "offset": 0,
       "length": 16777216,
-      "hash": "sha256-ea87e031cdf77ff559e911fd8baea4d95ea0d39700b147e4ff8672295b9e8f57",
+      "hash": "sha256-ed351bdf6e8edf953203d9ca88c3e8c461040a11a4e43c08596217c65c37ce5f",
       "zipPartIndex": 0
     },
     {
@@ -73,7 +85,7 @@
       "size": 16777216,
       "offset": 16777216,
       "length": 16777216,
-      "hash": "sha256-0f0f0ca38bae7f8c93475ef63ae99802063ad36ea73ec0426d6039517c8d3784",
+      "hash": "sha256-9c0ce2a35b6f463ef6e1f2b4f8b5585f549acdc5af220a19bd5db7267e7ae45d",
       "zipPartIndex": 1
     },
     {
@@ -82,16 +94,16 @@
       "size": 16777216,
       "offset": 33554432,
       "length": 16777216,
-      "hash": "sha256-e3ae0e9517d49014e61e239c48ee07c5a7e4354bbb930fa25d423be8e880da64",
+      "hash": "sha256-771479852035c087aa934f2cf952f7510f5a33fb1b25effc936158e56bb66161",
       "zipPartIndex": 2
     },
     {
       "sliceId": "0004",
       "fileName": "data_0003.bin",
-      "size": 14284852,
+      "size": 14895124,
       "offset": 50331648,
-      "length": 14284852,
-      "hash": "sha256-fcf928160aa95f1188cc36e8170cdb0c2ed6a14bbf6dc1b9929fe7b4b0564f21",
+      "length": 14895124,
+      "hash": "sha256-eb744a9e2160e7c66d9658bd7acc0aaf2f7a2cb86f49a703c2a0c66c34c77ad3",
       "zipPartIndex": 3
     }
   ]
