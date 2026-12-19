@@ -1,0 +1,98 @@
+{
+  "version": "2026-12-19T17:42:44.5107707Z",
+  "rootPath": "_self",
+  "files": [
+    {
+      "relativePath": "publish/CatalogTransfer.Core.pdb",
+      "size": 19572,
+      "hash": "sha256-601be1f804118d50228dd7bf6add2e973e5a28c548ed40b35c10df41d0aa7fd0",
+      "zipEntryName": "publish/CatalogTransfer.Core.pdb"
+    },
+    {
+      "relativePath": "publish/D3DCompiler_47_cor3.dll",
+      "size": 4916840,
+      "hash": "sha256-a05d04a270f68c8c6d6ea2d23bebf8cd1d5453b26b5442fa54965f90f1c62082",
+      "zipEntryName": "publish/D3DCompiler_47_cor3.dll"
+    },
+    {
+      "relativePath": "publish/mdl.conf.json",
+      "size": 379,
+      "hash": "sha256-ff2e591733ca7953f59b3c55ce182c1db04b12afa986b30fbf45c50ec34f9ee9",
+      "zipEntryName": "publish/mdl.conf.json"
+    },
+    {
+      "relativePath": "publish/MDL.exe",
+      "size": 146946867,
+      "hash": "sha256-6c462456535d258517e6ef01dbfa44b0c28257b2a8dc3c43be28e90f39591c99",
+      "zipEntryName": "publish/MDL.exe"
+    },
+    {
+      "relativePath": "publish/MDL.pdb",
+      "size": 39748,
+      "hash": "sha256-10b0f5d8391de4582234041a4cc0257d5f543f050ca985ae1a4467ddf7be761e",
+      "zipEntryName": "publish/MDL.pdb"
+    },
+    {
+      "relativePath": "publish/PenImc_cor3.dll",
+      "size": 157992,
+      "hash": "sha256-e1bcd85e177302a63f63b48a8f84e3686355f5058e559086a80844c1cf0f0466",
+      "zipEntryName": "publish/PenImc_cor3.dll"
+    },
+    {
+      "relativePath": "publish/PresentationNative_cor3.dll",
+      "size": 1237768,
+      "hash": "sha256-5de57dbc363e91b13791c24e5df76e1395b4256986de4c7844594ef809f7cbea",
+      "zipEntryName": "publish/PresentationNative_cor3.dll"
+    },
+    {
+      "relativePath": "publish/vcruntime140_cor3.dll",
+      "size": 119888,
+      "hash": "sha256-02c6aa0e6e624411a9f19b0360a7865ab15908e26024510e5c38a9c08362c35a",
+      "zipEntryName": "publish/vcruntime140_cor3.dll"
+    },
+    {
+      "relativePath": "publish/wpfgfx_cor3.dll",
+      "size": 1963816,
+      "hash": "sha256-5245476eed26c58e120dbad3cb138f8d7fac755836b611def109fee0d78aecb9",
+      "zipEntryName": "publish/wpfgfx_cor3.dll"
+    }
+  ],
+  "slices": [
+    {
+      "sliceId": "0001",
+      "fileName": "data_0000.bin",
+      "size": 16777216,
+      "offset": 0,
+      "length": 16777216,
+      "hash": "sha256-ea87e031cdf77ff559e911fd8baea4d95ea0d39700b147e4ff8672295b9e8f57",
+      "zipPartIndex": 0
+    },
+    {
+      "sliceId": "0002",
+      "fileName": "data_0001.bin",
+      "size": 16777216,
+      "offset": 16777216,
+      "length": 16777216,
+      "hash": "sha256-0f0f0ca38bae7f8c93475ef63ae99802063ad36ea73ec0426d6039517c8d3784",
+      "zipPartIndex": 1
+    },
+    {
+      "sliceId": "0003",
+      "fileName": "data_0002.bin",
+      "size": 16777216,
+      "offset": 33554432,
+      "length": 16777216,
+      "hash": "sha256-e3ae0e9517d49014e61e239c48ee07c5a7e4354bbb930fa25d423be8e880da64",
+      "zipPartIndex": 2
+    },
+    {
+      "sliceId": "0004",
+      "fileName": "data_0003.bin",
+      "size": 14284852,
+      "offset": 50331648,
+      "length": 14284852,
+      "hash": "sha256-fcf928160aa95f1188cc36e8170cdb0c2ed6a14bbf6dc1b9929fe7b4b0564f21",
+      "zipPartIndex": 3
+    }
+  ]
+}
