@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19T18:50:32.9949814Z",
+  "version": "2026-12-20T13:57:49.3426485Z",
   "rootPath": "_self",
   "files": [
     {
@@ -17,7 +17,7 @@
     {
       "relativePath": "publish/MDL.exe",
       "size": 148398484,
-      "hash": "sha256-5f7c7353aa8f50f2eec898336aa62b77c3dec6769f777735d0c2a05ed47e4430",
+      "hash": "sha256-b09320e3ad9022e4830e3a60a79e9437bc0606f3ddc5f5a83b9a168b812ae0b6",
       "zipEntryName": "publish/MDL.exe"
     },
     {
@@ -76,7 +76,7 @@
       "size": 16777216,
       "offset": 0,
       "length": 16777216,
-      "hash": "sha256-ed351bdf6e8edf953203d9ca88c3e8c461040a11a4e43c08596217c65c37ce5f",
+      "hash": "sha256-3d5d8684885bd5bca422d7232b090e15666a601b395ee8165e8f6489204df21a",
       "zipPartIndex": 0
     },
     {
@@ -85,7 +85,7 @@
       "size": 16777216,
       "offset": 16777216,
       "length": 16777216,
-      "hash": "sha256-9c0ce2a35b6f463ef6e1f2b4f8b5585f549acdc5af220a19bd5db7267e7ae45d",
+      "hash": "sha256-2a61ca14581898a8f1371a43294359db2816e7acb8ada59fd6f3c53ea820ad09",
       "zipPartIndex": 1
     },
     {
@@ -94,16 +94,16 @@
       "size": 16777216,
       "offset": 33554432,
       "length": 16777216,
-      "hash": "sha256-771479852035c087aa934f2cf952f7510f5a33fb1b25effc936158e56bb66161",
+      "hash": "sha256-02afdfcebb2793ec500a65918fe1d55e0fad67d1097cb70941dc65b91b285128",
       "zipPartIndex": 2
     },
     {
       "sliceId": "0004",
       "fileName": "data_0003.bin",
-      "size": 14895124,
+      "size": 14895143,
       "offset": 50331648,
-      "length": 14895124,
-      "hash": "sha256-eb744a9e2160e7c66d9658bd7acc0aaf2f7a2cb86f49a703c2a0c66c34c77ad3",
+      "length": 14895143,
+      "hash": "sha256-76556b4260f1ef3ca4b7f49e563a5d1ce11f90ecc8cf060f32ce0dbce16ac5fa",
       "zipPartIndex": 3
     }
   ]
